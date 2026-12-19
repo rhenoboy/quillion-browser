@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://media.quillion.example; media-src https://media.quillion.example; font-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Quillion Browser</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="app.css">
+<style id="custom"></style>
+</head>
+<body>
+<div id="bg" aria-hidden="true"><canvas></canvas><div class="media"></div><div class="dim"></div></div>
+<div id="grip"></div>
+<div id="app">
+  <div class="zone bar" data-zone="top"></div>
+  <div class="zone bar" data-zone="top2"></div>
+  <div id="middle">
+    <div class="zone side" data-zone="left"></div>
+    <main id="page"><div id="start"></div></main>
+    <aside id="panel" hidden></aside>
+    <div class="zone side" data-zone="right"></div>
+  </div>
+  <div class="zone bar" data-zone="bottom"></div>
+</div>
+<div id="pops"></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
